@@ -1,0 +1,9 @@
+*.user
+*.suo
+*.log
+*.part
+*.tmp
+__pycache__/
+build/
+dist/
+.vs/
